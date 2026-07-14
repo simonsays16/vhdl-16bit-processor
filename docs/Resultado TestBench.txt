@@ -1,0 +1,46 @@
+Note: INICIO DA SIMULACAO
+Time: 0 ps  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: -- Testes ADD
+Time: 30 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [ADD] R1 = R1 + 10 | Resultado: 10
+Time: 31 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [ADD] R1 = R1 + 5  | Resultado: 15
+Time: 41 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [ADD] R2 inicializado com 2.
+Time: 51 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [ADD] R1 = R1 + R2 | Resultado: 17
+Time: 61 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: -- Testes Sub
+Time: 70 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [SUB] R1 = R1 - 7  | Resultado: 10
+Time: 71 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [SUB] R1 = R1 - R1 | Resultado: 0
+Time: 81 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [SUB] R1 = 0 - 5   | Resultado: -5
+Time: 91 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: -- Testes Deslocamentos e Logica
+Time: 100 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [SETUP] R1 definido para 5.
+Time: 110 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [SETUP] R2 definido para 3.
+Time: 120 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [LSL] LSL R1       | Resultado: 10
+Time: 121 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [LSR] LSR R1       | Resultado: 5
+Time: 131 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [OR]  OR R1, R2    | Resultado: 7
+Time: 141 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [AND] AND R1, R2   | Resultado: 3
+Time: 151 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [NOT] NOT R2       | Resultado: -4
+Time: 161 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: -- Testes MemÃ³ria
+Time: 170 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [MEM] STORE R1     | (Verificar resultado em Load)
+Time: 180 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: [MEM] LOAD R1      | Resultado: 3
+Time: 181 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+Note: FIM DA SIMULACAO
+Time: 190 ns  Iteration: 0  Process: /tb_processador_binario/p_stimulus  File: C:/Users/simao/Projeto Final Arqui/inicio final/inicio final.srcs/sim_1/new/tb_final.vhd
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_processador_binario_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
